@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: producer-service
+  profiles:
+    active: api
